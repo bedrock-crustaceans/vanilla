@@ -1,0 +1,13 @@
+[package]
+name = "bedrock_vanilla_codec"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "Apache-2.0"
+publish = false
+description = "Compact container formats for the vendored vanilla data"
+
+[dependencies]
+brotli = "9.1.3"
+nbtx = { git = "https://github.com/bedrock-crustaceans/nbtx", default-features = false, features = ["nbt", "preserve_order"] }

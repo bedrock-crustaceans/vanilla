@@ -1,0 +1,686 @@
+{
+  "rule_sets": {
+    "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "deepslate_bricks",
+              "chance": 0.3
+            }
+          },
+          "to": "cracked_deepslate_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "deepslate_tiles",
+              "chance": 0.3
+            }
+          },
+          "to": "cracked_deepslate_tiles"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "soul_lantern",
+              "chance": 0.05
+            }
+          },
+          "to": "air"
+        },
+        {
+          "from": {
+            "any_of": {
+              "blocks": [
+                "cobbled_deepslate",
+                "cracked_deepslate_bricks",
+                "cracked_deepslate_tiles",
+                "deepslate",
+                "deepslate_brick_slab",
+                "deepslate_brick_stairs",
+                "deepslate_bricks",
+                "deepslate_tile_slab",
+                "deepslate_tiles",
+                "gray_wool"
+              ],
+              "chance": 0.05
+            }
+          },
+          "to": "air"
+        }
+      ],
+      "not_in": [
+        "bedrock",
+        "lit_redstone_lamp",
+        "mob_spawner",
+        "powered_comparator",
+        "powered_repeater",
+        "redstone_lamp",
+        "redstone_wire",
+        "reinforced_deepslate",
+        "sculk_sensor",
+        "unpowered_comparator",
+        "unpowered_repeater"
+      ]
+    },
+    "ancient_city_city_center__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "deepslate_bricks",
+              "chance": 0.3
+            }
+          },
+          "to": "cracked_deepslate_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "deepslate_tiles",
+              "chance": 0.3
+            }
+          },
+          "to": "cracked_deepslate_tiles"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "soul_lantern",
+              "chance": 0.05
+            }
+          },
+          "to": "air"
+        }
+      ],
+      "not_in": [
+        "bedrock",
+        "lit_redstone_lamp",
+        "mob_spawner",
+        "powered_comparator",
+        "powered_repeater",
+        "redstone_lamp",
+        "redstone_wire",
+        "reinforced_deepslate",
+        "sculk_sensor",
+        "unpowered_comparator",
+        "unpowered_repeater"
+      ]
+    },
+    "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "deepslate_bricks",
+              "chance": 0.3
+            }
+          },
+          "to": "cracked_deepslate_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "deepslate_tiles",
+              "chance": 0.3
+            }
+          },
+          "to": "cracked_deepslate_tiles"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "deepslate_tile_slab",
+              "chance": 0.3
+            }
+          },
+          "to": "air"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "soul_lantern",
+              "chance": 0.05
+            }
+          },
+          "to": "air"
+        },
+        {
+          "from": {
+            "any_of": {
+              "blocks": [
+                "cobbled_deepslate",
+                "cracked_deepslate_bricks",
+                "cracked_deepslate_tiles",
+                "deepslate",
+                "deepslate_brick_slab",
+                "deepslate_brick_stairs",
+                "deepslate_bricks",
+                "deepslate_tile_slab",
+                "deepslate_tiles",
+                "gray_wool"
+              ],
+              "chance": 0.05
+            }
+          },
+          "to": "air"
+        }
+      ],
+      "not_in": [
+        "bedrock",
+        "lit_redstone_lamp",
+        "mob_spawner",
+        "powered_comparator",
+        "powered_repeater",
+        "redstone_lamp",
+        "redstone_wire",
+        "reinforced_deepslate",
+        "sculk_sensor",
+        "unpowered_comparator",
+        "unpowered_repeater"
+      ]
+    }
+  },
+  "pools": {
+    "ancient_city/city/entrance": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "ancient_city/city/entrance/entrance_connector",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city/entrance/entrance_path_1",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city/entrance/entrance_path_2",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city/entrance/entrance_path_3",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city/entrance/entrance_path_4",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city/entrance/entrance_path_5",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        }
+      ]
+    },
+    "ancient_city/city_center": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "ancient_city/city_center/city_center_1",
+            "weight": 1,
+            "rules": "ancient_city_city_center__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city_center/city_center_2",
+            "weight": 1,
+            "rules": "ancient_city_city_center__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city_center/city_center_3",
+            "weight": 1,
+            "rules": "ancient_city_city_center__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        }
+      ]
+    },
+    "ancient_city/city_center/walls": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "ancient_city/city_center/walls/bottom_1",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city_center/walls/bottom_2",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city_center/walls/bottom_left_corner",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city_center/walls/bottom_right_corner_1",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city_center/walls/bottom_right_corner_2",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city_center/walls/left",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city_center/walls/right",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city_center/walls/top",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city_center/walls/top_right_corner",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/city_center/walls/top_left_corner",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        }
+      ]
+    },
+    "ancient_city/sculk": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "feature": {
+            "feature": "sculk_patch_feature_ancient_city",
+            "weight": 6
+          }
+        },
+        {
+          "empty": {
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "ancient_city/structures": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "empty": {
+            "weight": 7
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/barracks",
+            "weight": 4,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/chamber_1",
+            "weight": 4,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/chamber_2",
+            "weight": 4,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/chamber_3",
+            "weight": 4,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/sauna_1",
+            "weight": 4,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/small_statue",
+            "weight": 4,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/large_ruin_1",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/tall_ruin_1",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/tall_ruin_2",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/tall_ruin_3",
+            "weight": 2,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/tall_ruin_4",
+            "weight": 2,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/medium_ruin_1",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/medium_ruin_2",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/small_ruin_1",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/small_ruin_2",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/large_pillar_1",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/medium_pillar_1",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/ice_box_1",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/camp_1",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/camp_2",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/structures/camp_3",
+            "weight": 1,
+            "rules": "ancient_city__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        }
+      ]
+    },
+    "ancient_city/walls": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_corner_wall_1",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_intersection_wall_1",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_lshape_wall_1",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_1",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_2",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_stairs_1",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_stairs_2",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_stairs_3",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_stairs_4",
+            "weight": 4,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_passage_1",
+            "weight": 3,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/ruined_corner_wall_1",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/ruined_corner_wall_2",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/ruined_horizontal_wall_stairs_1",
+            "weight": 2,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/ruined_horizontal_wall_stairs_2",
+            "weight": 2,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/ruined_horizontal_wall_stairs_3",
+            "weight": 3,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/ruined_horizontal_wall_stairs_4",
+            "weight": 3,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        }
+      ]
+    },
+    "ancient_city/walls/no_corners": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_1",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_2",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_stairs_1",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_stairs_2",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_stairs_3",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_stairs_4",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        },
+        {
+          "template": {
+            "location": "ancient_city/walls/intact_horizontal_wall_bridge",
+            "weight": 1,
+            "rules": "ancient_city_walls__deepslate_bricks_deepslate_tiles_to_cracked_deepslate_bricks_cracked_deepslate_tiles"
+          }
+        }
+      ]
+    }
+  }
+}

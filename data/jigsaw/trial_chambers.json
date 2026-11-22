@@ -1,0 +1,1513 @@
+{
+  "rule_sets": {
+    "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "waxed_copper_bulb",
+              "chance": 0.1
+            }
+          },
+          "to": "waxed_oxidized_copper_bulb",
+          "to_states": {
+            "lit": true,
+            "powered_bit": false
+          }
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "waxed_copper_bulb",
+              "chance": 0.3333333
+            }
+          },
+          "to": "waxed_weathered_copper_bulb",
+          "to_states": {
+            "lit": true,
+            "powered_bit": false
+          }
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "waxed_copper_bulb",
+              "chance": 0.5
+            }
+          },
+          "to": "waxed_exposed_copper_bulb",
+          "to_states": {
+            "lit": true,
+            "powered_bit": false
+          }
+        }
+      ],
+      "protect": "#minecraft:not_feature_replaceable"
+    }
+  },
+  "pools": {
+    "trial_chambers/atrium": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/corridor/atrium/bogged_relief",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/atrium/breeze_relief",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/atrium/spiral_relief",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/atrium/spider_relief",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/atrium/grand_staircase_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/atrium/grand_staircase_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/atrium/grand_staircase_3",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/chamber/addon": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/chamber/addon/full_stacked_walkway",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/addon/full_stacked_walkway_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/addon/full_corner_column",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/addon/grate_bridge",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/addon/hanging_platform",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/addon/short_grate_platform",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/addon/short_platform",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/addon/lower_staircase_down",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/addon/walkway_with_bridge_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/addon/c1_breeze",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/chamber/assembly": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/full_column",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/cover_1",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/cover_2",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/cover_3",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/cover_4",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/cover_5",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/cover_6",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/cover_7",
+            "weight": 5
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/platform_1",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/spawner_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/hanging_1",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/hanging_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/hanging_3",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/hanging_4",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/hanging_5",
+            "weight": 4
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/left_staircase_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/left_staircase_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/left_staircase_3",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/right_staircase_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/right_staircase_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly/right_staircase_3",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/chamber/end": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/corridor/end_1",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/end_2",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        }
+      ]
+    },
+    "trial_chambers/chamber/entrance_cap": {
+      "fallback": "trial_chambers/chamber/entrance_cap",
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/chamber/entrance_cap",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        }
+      ]
+    },
+    "trial_chambers/chamber/eruption": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/chamber/eruption/center_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/eruption/breeze_slice_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/eruption/slice_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/eruption/slice_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/eruption/slice_3",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/eruption/quadrant_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/eruption/quadrant_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/eruption/quadrant_3",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/eruption/quadrant_4",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/eruption/quadrant_5",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/chamber/pedestal": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/chamber/pedestal/center_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/pedestal/slice_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/pedestal/slice_2",
+            "weight": 3
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/pedestal/slice_3",
+            "weight": 3
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/pedestal/slice_4",
+            "weight": 3
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/pedestal/slice_5",
+            "weight": 3
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/pedestal/ominous_slice_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/pedestal/quadrant_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/pedestal/quadrant_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/pedestal/quadrant_3",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/quadrant_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/quadrant_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/quadrant_3",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/quadrant_4",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/chamber/slanted": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/center",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/hallway_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/hallway_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/hallway_3",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/hallway_4",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/hallway_5",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/quadrant_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/quadrant_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/quadrant_3",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/quadrant_4",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/ramp_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/ramp_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/ramp_3",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/ramp_4",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted/ominous_upper_arm_1",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/chambers/end": {
+      "fallback": "trial_chambers/hallway/fallback",
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/chamber/chamber_1",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/eruption",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        }
+      ]
+    },
+    "trial_chambers/chests/contents/supply": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/chests/supply",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/chests/supply": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/chests/connectors/supply",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/corridor": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/corridor/second_plate",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/intersection/intersection_1",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/intersection/intersection_2",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/intersection/intersection_3",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/first_plate",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/atrium_1",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/entrance_1",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/entrance_2",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/entrance_3",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        }
+      ]
+    },
+    "trial_chambers/corridor/slices": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/corridor/straight_1",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/straight_2",
+            "weight": 2,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/straight_3",
+            "weight": 2,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/straight_4",
+            "weight": 2,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/straight_5",
+            "weight": 2,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/straight_6",
+            "weight": 2,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/straight_7",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/straight_8",
+            "weight": 2,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        }
+      ]
+    },
+    "trial_chambers/corridors/addon/lower": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "empty": {
+            "weight": 8
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/staircase",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/wall",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/ladder_to_middle",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/arrow_dispenser",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/bridge_lower",
+            "weight": 2
+          }
+        }
+      ]
+    },
+    "trial_chambers/corridors/addon/middle": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "empty": {
+            "weight": 8
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/open_walkway",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/walled_walkway",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/corridors/addon/middle_upper": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "empty": {
+            "weight": 6
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/open_walkway_upper",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/chandelier_upper",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/decoration_upper",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/head_upper",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/reward_upper",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/decor": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "empty": {
+            "weight": 22
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/decor/EMPTY_pot",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/decor/dead_bush_pot",
+            "weight": 2
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/decor/undecorated_pot",
+            "weight": 10
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/decor/flow_pot",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/decor/guster_pot",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/decor/scrape_pot",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/decor/candle_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/decor/candle_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/decor/candle_3",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/decor/candle_4",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/decor/barrel",
+            "weight": 2
+          }
+        }
+      ]
+    },
+    "trial_chambers/decor/chamber": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "empty": {
+            "weight": 4
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/decor/undecorated_pot",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/dispensers/chamber": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "empty": {
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/dispensers/chamber",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/dispensers/wall_dispenser",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/dispensers/floor_dispenser",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/entrance": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/display_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/display_2",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/corridor/addon/display_3",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/hallway": {
+      "fallback": "trial_chambers/hallway/fallback",
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/hallway/corridor_connector_1",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/upper_hallway_connector",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/lower_hallway_connector",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/rubble",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/chamber_1",
+            "weight": 150,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/chamber_2",
+            "weight": 150,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/chamber_4",
+            "weight": 150,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/chamber_8",
+            "weight": 150,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/assembly",
+            "weight": 150,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/eruption",
+            "weight": 150,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/slanted",
+            "weight": 150,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/chamber/pedestal",
+            "weight": 150,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/rubble_chamber",
+            "weight": 10,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/rubble_chamber_thin",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/cache_1",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/left_corner",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/right_corner",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/corner_staircase",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/corner_staircase_down",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/long_straight_staircase",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/long_straight_staircase_down",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/straight",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/straight_staircase",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/straight_staircase_down",
+            "weight": 1,
+            "rules": "trial_chambers__waxed_copper_bulb_to_waxed_oxidized_copper_bulb_waxed_weathered_copper_bulb"
+          }
+        }
+      ]
+    },
+    "trial_chambers/hallway/fallback": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/hallway/rubble",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/rubble_chamber",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/rubble_thin",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/hallway/rubble_chamber_thin",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/reward/all": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/reward/vault",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/reward/contents/default": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/reward/vault",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/reward/ominous_vault": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/reward/ominous_vault",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/all": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/connectors/ranged",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/spawner/connectors/melee",
+            "weight": 1
+          }
+        },
+        {
+          "template": {
+            "location": "trial_chambers/spawner/connectors/small_melee",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/breeze": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/connectors/breeze",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/contents/breeze": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/breeze/breeze",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/melee": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/connectors/melee",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/melee/husk": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/melee/husk",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/melee/spider": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/melee/spider",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/melee/zombie": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/melee/zombie",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/ranged": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/connectors/ranged",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/ranged/poison_skeleton": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/ranged/poison_skeleton",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/ranged/skeleton": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/ranged/skeleton",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/ranged/stray": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/ranged/stray",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/slow_ranged": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/connectors/slow_ranged",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/slow_ranged/poison_skeleton": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/slow_ranged/poison_skeleton",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/slow_ranged/skeleton": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/slow_ranged/skeleton",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/slow_ranged/stray": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/slow_ranged/stray",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/small_melee": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/connectors/small_melee",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/small_melee/baby_zombie": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/small_melee/baby_zombie",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/small_melee/cave_spider": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/small_melee/cave_spider",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/small_melee/silverfish": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/small_melee/silverfish",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "trial_chambers/spawner/small_melee/slime": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "trial_chambers/spawner/small_melee/slime",
+            "weight": 1
+          }
+        }
+      ]
+    }
+  }
+}

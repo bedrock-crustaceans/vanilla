@@ -1,0 +1,22 @@
+[package]
+name = "bedrock_vanilla"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+publish = false
+description = "Vanilla Bedrock worldgen data (biomes, worldgen documents and structure templates), embedded as compressed packs. The data is not covered by a license, see NOTICE.md"
+readme = "README.md"
+include = ["src", "pack", "README.md", "NOTICE.md", "LICENSE"]
+
+[dependencies]
+bedrock_vanilla_codec = { path = "codec" }
+
+[workspace]
+members = ["codec", "tools/xtask"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+repository = "https://github.com/bedrock-crustaceans/vanilla"

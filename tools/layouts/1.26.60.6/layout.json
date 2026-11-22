@@ -1,0 +1,64 @@
+{
+  "base": 93824992231424,
+  "registry_getters": [
+    216144096,
+    216227424
+  ],
+  "predicates": {
+    "264528776": "tag_string_matches",
+    "264531512": "capped_archeology",
+    "264531944": "actor_match",
+    "264531992": "always_true",
+    "264532072": "true_if_found",
+    "264532152": "always_true_except",
+    "264532232": "block_match",
+    "264532312": "block_match_random",
+    "264532392": "capped_random",
+    "264532488": "axis_aligned_position"
+  },
+  "processors": {
+    "rule": 264521680,
+    "protected": 264521592,
+    "capped": 264521240
+  },
+  "aliases": {
+    "direct": 264529648,
+    "random": 264529800,
+    "group": 264529952
+  },
+  "blocks": {
+    "object_size": 1024,
+    "properties_offset": 264,
+    "flags_offset": 33,
+    "thickness_offset": 296,
+    "support_all_bit": 18,
+    "support_top_bit": 17,
+    "solid_bit": 2,
+    "blocking_bit": 4
+  },
+  "elements": {
+    "single": 264530744,
+    "feature": 264531784,
+    "empty": 264531624
+  },
+  "rules": {
+    "words": 29,
+    "random_block_match_input": 2
+  },
+  "biomes": {
+    "vtable": 263978088,
+    "name_offset": 408,
+    "id_offset": 360
+  },
+  "block_states": {
+    "serialization_offset": 240,
+    "hash_offset": 280,
+    "vtable": 263950872,
+    "tags": {
+      "byte": 264657496,
+      "int": 264658168,
+      "string": 264658960,
+      "compound": 264657608
+    }
+  }
+}

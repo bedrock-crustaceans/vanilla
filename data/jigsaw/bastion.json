@@ -1,0 +1,1990 @@
+{
+  "rule_sets": {
+    "bastion_bridge__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "polished_blackstone_bricks",
+              "chance": 0.3
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.0001
+            }
+          },
+          "to": "air"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "gold_block",
+              "chance": 0.3
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.01
+            }
+          },
+          "to": "gilded_blackstone"
+        }
+      ]
+    },
+    "bastion_bridge__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air_2": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "polished_blackstone_bricks",
+              "chance": 0.4
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.01
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "polished_blackstone_bricks",
+              "chance": 0.0001
+            }
+          },
+          "to": "air"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.0001
+            }
+          },
+          "to": "air"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "gold_block",
+              "chance": 0.3
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.01
+            }
+          },
+          "to": "gilded_blackstone"
+        }
+      ]
+    },
+    "bastion_bridge_bridge_pieces__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "polished_blackstone_bricks",
+              "chance": 0.3
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.0001
+            }
+          },
+          "to": "air"
+        }
+      ]
+    },
+    "bastion_bridge_starting_pieces__chiseled_polished_blackstone_gold_block_to_air_cracked_polished_blackstone_bricks": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "chiseled_polished_blackstone",
+              "chance": 0.5
+            }
+          },
+          "to": "air"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "gold_block",
+              "chance": 0.6
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.01
+            }
+          },
+          "to": "gilded_blackstone"
+        }
+      ]
+    },
+    "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "polished_blackstone_bricks",
+              "chance": 0.1
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.0001
+            }
+          },
+          "to": "air"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.01
+            }
+          },
+          "to": "gilded_blackstone"
+        }
+      ]
+    },
+    "bastion_hoglin_stable_walls__chiseled_polished_blackstone_gold_block_to_air_cracked_polished_blackstone_bricks": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "chiseled_polished_blackstone",
+              "chance": 0.5
+            }
+          },
+          "to": "air"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "gold_block",
+              "chance": 0.1
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.01
+            }
+          },
+          "to": "gilded_blackstone"
+        }
+      ]
+    },
+    "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "polished_blackstone_bricks",
+              "chance": 0.35
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "chiseled_polished_blackstone",
+              "chance": 0.1
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.01
+            }
+          },
+          "to": "gilded_blackstone"
+        }
+      ]
+    },
+    "bastion_treasure__polished_blackstone_bricks_to_air_cracked_polished_blackstone_bricks": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "polished_blackstone_bricks",
+              "chance": 0.01
+            }
+          },
+          "to": "air"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "polished_blackstone_bricks",
+              "chance": 0.5
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "polished_blackstone_bricks",
+              "chance": 0.3
+            }
+          },
+          "to": "blackstone"
+        }
+      ]
+    },
+    "bastion_treasure_ramparts__gold_block_polished_blackstone_bricks_to_cracked_polished_blackstone_bricks_air": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "gold_block",
+              "chance": 0.3
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "block": "polished_blackstone_bricks"
+          },
+          "to": "air",
+          "fade": {
+            "axis": "y",
+            "chance": [
+              0.0,
+              0.05
+            ],
+            "distance": [
+              0,
+              100
+            ]
+          }
+        }
+      ]
+    },
+    "bastion_treasure_ramparts__magma_cracked_polished_blackstone_bricks_to_cracked_polished_blackstone_bricks_polished_blackstone_bricks": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "magma",
+              "chance": 0.75
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "cracked_polished_blackstone_bricks",
+              "chance": 0.15
+            }
+          },
+          "to": "polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.01
+            }
+          },
+          "to": "gilded_blackstone"
+        }
+      ]
+    },
+    "bastion_treasure_roofs__polished_blackstone_bricks_to_cracked_polished_blackstone_bricks_air": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "polished_blackstone_bricks",
+              "chance": 0.3
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "polished_blackstone_bricks",
+              "chance": 0.15
+            }
+          },
+          "to": "air"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "polished_blackstone_bricks",
+              "chance": 0.3
+            }
+          },
+          "to": "blackstone"
+        }
+      ]
+    },
+    "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air": {
+      "rules": [
+        {
+          "from": {
+            "chance": {
+              "block": "polished_blackstone_bricks",
+              "chance": 0.3
+            }
+          },
+          "to": "cracked_polished_blackstone_bricks"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.0001
+            }
+          },
+          "to": "air"
+        },
+        {
+          "from": {
+            "chance": {
+              "block": "blackstone",
+              "chance": 0.01
+            }
+          },
+          "to": "gilded_blackstone"
+        }
+      ]
+    }
+  },
+  "pools": {
+    "bastion/blocks/gold": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/blocks/air",
+            "weight": 3
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/blocks/gold",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "bastion/bridge/bridge_pieces": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/bridge/bridge_pieces/bridge",
+            "weight": 1,
+            "rules": "bastion_bridge_bridge_pieces__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/bridge/connectors": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/bridge/connectors/back_bridge_top",
+            "weight": 1,
+            "rules": "bastion_bridge__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/bridge/connectors/back_bridge_bottom",
+            "weight": 1,
+            "rules": "bastion_bridge__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/bridge/legs": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/bridge/legs/leg_0",
+            "weight": 1,
+            "rules": "bastion_bridge__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/bridge/legs/leg_1",
+            "weight": 1,
+            "rules": "bastion_bridge__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/bridge/rampart_plates": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/bridge/rampart_plates/plate_0",
+            "weight": 1,
+            "rules": "bastion_bridge__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air_2"
+          }
+        }
+      ]
+    },
+    "bastion/bridge/ramparts": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/bridge/ramparts/rampart_0",
+            "weight": 1,
+            "rules": "bastion_bridge__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air_2"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/bridge/ramparts/rampart_1",
+            "weight": 1,
+            "rules": "bastion_bridge__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air_2"
+          }
+        }
+      ]
+    },
+    "bastion/bridge/start": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/bridge/starting_pieces/entrance_base",
+            "weight": 1,
+            "rules": "bastion_bridge__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/bridge/starting_pieces": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/bridge/starting_pieces/entrance",
+            "weight": 1,
+            "rules": "bastion_bridge_starting_pieces__chiseled_polished_blackstone_gold_block_to_air_cracked_polished_blackstone_bricks"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/bridge/starting_pieces/entrance_face",
+            "weight": 1,
+            "rules": "bastion_bridge__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/bridge/walls": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/bridge/walls/wall_base_0",
+            "weight": 1,
+            "rules": "bastion_bridge__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air_2"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/bridge/walls/wall_base_1",
+            "weight": 1,
+            "rules": "bastion_bridge__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air_2"
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/connectors": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/connectors/end_post_connector",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/large_stables/inner": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/large_stables/inner_0",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/large_stables/inner_1",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/large_stables/inner_2",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/large_stables/inner_3",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/large_stables/outer": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/large_stables/outer_0",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/large_stables/outer_1",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/large_stables/outer_2",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/large_stables/outer_3",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/mirrored_starting_pieces": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/starting_pieces/stairs_0_mirrored",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/starting_pieces/stairs_1_mirrored",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/starting_pieces/stairs_2_mirrored",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/starting_pieces/stairs_3_mirrored",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/starting_pieces/stairs_4_mirrored",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/origin": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/air_base",
+            "weight": 1
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/posts": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/posts/stair_post",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/posts/end_post",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/rampart_plates": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/rampart_plates/rampart_plate_1",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/ramparts": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/ramparts/ramparts_1",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/ramparts/ramparts_2",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/ramparts/ramparts_3",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/small_stables/inner": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/small_stables/inner_0",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/small_stables/inner_1",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/small_stables/inner_2",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/small_stables/inner_3",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/small_stables/inner_4",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/small_stables/outer": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/small_stables/outer_0",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/small_stables/outer_1",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/small_stables/outer_2",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/small_stables/outer_3",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/small_stables/outer_4",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/stairs": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_1_0",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_1_1",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_1_2",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_1_3",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_1_4",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_2_0",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_2_1",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_2_2",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_2_3",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_2_4",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_3_0",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_3_1",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_3_2",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_3_3",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/stairs/stairs_3_4",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/starting_pieces": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/starting_pieces/starting_stairs_0",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/starting_pieces/starting_stairs_1",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/starting_pieces/starting_stairs_2",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/starting_pieces/starting_stairs_3",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/starting_pieces/starting_stairs_4",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/wall_bases": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/walls/wall_base",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/hoglin_stable/walls": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/walls/side_wall_0",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable_walls__chiseled_polished_blackstone_gold_block_to_air_cracked_polished_blackstone_bricks"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/hoglin_stable/walls/side_wall_1",
+            "weight": 1,
+            "rules": "bastion_hoglin_stable_walls__chiseled_polished_blackstone_gold_block_to_air_cracked_polished_blackstone_bricks"
+          }
+        }
+      ]
+    },
+    "bastion/mobs/hoglin": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/mobs/hoglin",
+            "weight": 2,
+            "reload_actor_loot_tables": true
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/mobs/empty",
+            "weight": 1,
+            "reload_actor_loot_tables": true
+          }
+        }
+      ]
+    },
+    "bastion/mobs/piglin": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/mobs/melee_piglin",
+            "weight": 1,
+            "reload_actor_loot_tables": true
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/mobs/sword_piglin",
+            "weight": 4,
+            "reload_actor_loot_tables": true
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/mobs/crossbow_piglin",
+            "weight": 4,
+            "reload_actor_loot_tables": true
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/mobs/empty",
+            "weight": 1,
+            "reload_actor_loot_tables": true
+          }
+        }
+      ]
+    },
+    "bastion/mobs/piglin_melee": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/mobs/melee_piglin_always",
+            "weight": 1,
+            "reload_actor_loot_tables": true
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/mobs/melee_piglin",
+            "weight": 5,
+            "reload_actor_loot_tables": true
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/mobs/sword_piglin",
+            "weight": 1,
+            "reload_actor_loot_tables": true
+          }
+        }
+      ]
+    },
+    "bastion/treasure/bases": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/bases/lava_basin",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/bases/centers": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/bases/centers__center_0",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/bases/centers__center_1",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/bases/centers__center_2",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/bases/centers__center_3",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/brains": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/brains/center_brain",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/connectors": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/connectors/center_to_wall_middle",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/connectors/center_to_wall_top",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/connectors/center_to_wall_top_entrance",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/corners/bottom": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/corners/bottom__corner_0",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/corners/bottom__corner_1",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/corners/edges": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/corners/edges__bottom",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_to_air_cracked_polished_blackstone_bricks"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/corners/edges__middle",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_to_air_cracked_polished_blackstone_bricks"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/corners/edges__top",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_to_air_cracked_polished_blackstone_bricks"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/corners/middle": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/corners/middle__corner_0",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/corners/middle__corner_1",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/corners/top": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/corners/top__corner_0",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/corners/top__corner_1",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/entrances": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/entrances/entrance_0",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/extensions/houses": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/house_0",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/house_1",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/extensions/large_pool": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/empty",
+            "weight": 3,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/fire_room",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/large_bridge_0",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/large_bridge_1",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/large_bridge_2",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/large_bridge_3",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/roofed_bridge",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/extensions/small_pool": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/empty",
+            "weight": 2,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/fire_room",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/small_bridge_0",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/small_bridge_1",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/small_bridge_2",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/extensions/small_bridge_3",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/ramparts": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/ramparts/mid_wall_main",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/ramparts/mid_wall_side",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/ramparts/bottom_wall_0",
+            "weight": 1,
+            "rules": "bastion_treasure_ramparts__magma_cracked_polished_blackstone_bricks_to_cracked_polished_blackstone_bricks_polished_blackstone_bricks"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/ramparts/top_wall",
+            "weight": 1,
+            "rules": "bastion_treasure_ramparts__gold_block_polished_blackstone_bricks_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/ramparts/lava_basin_side",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/ramparts/lava_basin_main",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/roofs": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/roofs/wall_roof",
+            "weight": 1,
+            "rules": "bastion_treasure_roofs__polished_blackstone_bricks_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/roofs/corner_roof",
+            "weight": 1,
+            "rules": "bastion_treasure_roofs__polished_blackstone_bricks_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/roofs/center_roof",
+            "weight": 1,
+            "rules": "bastion_treasure_roofs__polished_blackstone_bricks_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/stairs": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/stairs/lower_stairs",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/starters": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/big_air_full",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/walls": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/walls/lava_wall",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/walls/entrance_wall",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_to_air_cracked_polished_blackstone_bricks"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/walls/bottom": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/walls/bottom__wall_0",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/walls/bottom__wall_1",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/walls/bottom__wall_2",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/walls/bottom__wall_3",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/walls/mid": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/walls/mid__wall_0",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/walls/mid__wall_1",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/walls/mid__wall_2",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/walls/outer": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/walls/outer__top_corner",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_to_air_cracked_polished_blackstone_bricks"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/walls/outer__mid_corner",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_to_air_cracked_polished_blackstone_bricks"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/walls/outer__bottom_corner",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_to_air_cracked_polished_blackstone_bricks"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/walls/outer__outer_wall",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_to_air_cracked_polished_blackstone_bricks"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/walls/outer__medium_outer_wall",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_to_air_cracked_polished_blackstone_bricks"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/walls/outer__tall_outer_wall",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_to_air_cracked_polished_blackstone_bricks"
+          }
+        }
+      ]
+    },
+    "bastion/treasure/walls/top": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/treasure/walls/top__main_entrance",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/walls/top__wall_0",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/treasure/walls/top__wall_1",
+            "weight": 1,
+            "rules": "bastion_treasure__polished_blackstone_bricks_chiseled_polished_blackstone_to_cracked_polished_blackstone_bricks_gilded_blackstone"
+          }
+        }
+      ]
+    },
+    "bastion/units/air_base": {
+      "projection": "rigid",
+      "post_process": "all",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/air_base",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/center_pieces": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/center_pieces/center_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/center_pieces/center_1",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/center_pieces/center_2",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/edge_wall_units": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/wall_units/edge_0_large",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/edges": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/edges/edge_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/fillers/stage_0": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/fillers/stage_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/large_ramparts": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/ramparts/ramparts_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/pathways": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/pathways/pathway_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/pathways/pathway_wall_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/rampart_plates": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/rampart_plates/plate_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/ramparts": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/ramparts/ramparts_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/ramparts/ramparts_1",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/ramparts/ramparts_2",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/stages/rot/stage_1": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/stages/rot__stage_1_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/stages/stage_0": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_0_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_0_1",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_0_2",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_0_3",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/stages/stage_1": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_1_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_1_1",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_1_2",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_1_3",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/stages/stage_2": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_2_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_2_1",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/stages/stage_3": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_3_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_3_1",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_3_2",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/stages/stage_3_3",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/wall_units": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/wall_units/unit_0",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    },
+    "bastion/units/walls/wall_bases": {
+      "projection": "rigid",
+      "post_process": "none",
+      "elements": [
+        {
+          "template": {
+            "location": "bastion/units/walls/wall_base",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        },
+        {
+          "template": {
+            "location": "bastion/units/walls/connected_wall",
+            "weight": 1,
+            "rules": "bastion_units__polished_blackstone_bricks_blackstone_to_cracked_polished_blackstone_bricks_air"
+          }
+        }
+      ]
+    }
+  }
+}

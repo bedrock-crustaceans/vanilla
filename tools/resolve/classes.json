@@ -1,0 +1,42 @@
+{
+  "level": "5Level",
+  "registry_getter_slots": [94, 93],
+  "block_root": "9BlockType",
+  "biome": "5Biome",
+  "block_states": {
+    "block": "5Block",
+    "tags": {
+      "byte": "7ByteTag",
+      "int": "6IntTag",
+      "string": "9StringTag",
+      "compound": "11CompoundTag"
+    }
+  },
+  "processors": {
+    "rule": "N2br8worldgen10processors4RuleE",
+    "protected": "N2br8worldgen10processors14ProtectedBlockE",
+    "capped": "N2br8worldgen10processors6CappedE"
+  },
+  "aliases": {
+    "direct": "N24PoolAliasBindingInternal22DirectPoolAliasBindingE",
+    "random": "N24PoolAliasBindingInternal22RandomPoolAliasBindingE",
+    "group": "N24PoolAliasBindingInternal27RandomGroupPoolAliasBindingE"
+  },
+  "elements": {
+    "single": "20StructurePoolElement",
+    "feature": "18FeaturePoolElement",
+    "empty": "16EmptyPoolElement"
+  },
+  "predicates": {
+    "tag_string_matches": "51StructurePoolBlockTagPredicateBlockTagStringMatches",
+    "capped_archeology": "59StructurePoolBlockPredicateCappedArcheologyBlockReplacement",
+    "actor_match": "37StructurePoolActorPredicateActorMatch",
+    "always_true": "37StructurePoolBlockPredicateAlwaysTrue",
+    "true_if_found": "38StructurePoolBlockPredicateTrueIfFound",
+    "always_true_except": "43StructurePoolBlockPredicateAlwaysTrueExcept",
+    "block_match": "37StructurePoolBlockPredicateBlockMatch",
+    "block_match_random": "43StructurePoolBlockPredicateBlockMatchRandom",
+    "capped_random": "55StructurePoolBlockPredicateCappedRandomBlockReplacement",
+    "axis_aligned_position": "46StructurePoolBlockPredicateAxisAlignedPosition"
+  }
+}
