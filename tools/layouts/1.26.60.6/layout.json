@@ -65,5 +65,9 @@
   },
   "pool_element": {
     "processors_offset": 240
+  },
+  "protected_tag": {
+    "offset": 16,
+    "kind": "string"
   }
 }

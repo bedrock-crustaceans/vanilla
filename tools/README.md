@@ -82,6 +82,7 @@ python capture/block_states.py <bds dir> <block_hashes.json>
 | `processors` | `gdb/jigsaw` | Vtable offsets of the `rule`, `protected` and `capped` processors. |
 | `elements` | `gdb/jigsaw` | Vtable offsets of the `single`, `feature` and `empty` pool elements. |
 | `rules` | `gdb/jigsaw`, `xtask jigsaw` | Processor rule layout: `words` (size of a rule in 8 byte words), `random_block_match_input` (input variant index), `input_word` (word holding that index) and `block_word` (word holding the target block). |
+| `protected_tag` | `gdb/jigsaw` | `offset` and `kind` (`string` for a libc++ string, `view` for a pointer and a length) of the tag name in a `protected` processor. |
 | `pool_element` | `gdb/jigsaw` | `processors_offset`, the offset of the processors pointer in a pool element. |
 | `block_states` | `capture/block_states.py` | `vtable` of `Block`, the `tags` vtables (`byte`, `int`, `string`, `compound`), and the offsets of the serialization compound and the network hash. |
 | `biomes` | `capture/biomes.py`, `capture/biome_climate.py` | `vtable` of `Biome`, and the offsets of its `name_offset` and `id_offset`. |

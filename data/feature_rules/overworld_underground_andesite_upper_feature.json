@@ -1,5 +1,5 @@
 {
-  "format_version": "1.13.0",
+  "format_version": "1.26.40",
   "minecraft:feature_rules": {
     "description": {
       "identifier": "minecraft:overworld_underground_andesite_upper_feature",
@@ -7,22 +7,32 @@
     },
     "conditions": {
       "placement_pass": "underground_pass",
-      "minecraft:biome_filter": [
-        {
-          "any_of": [
-            {
-              "test": "has_biome_tag",
-              "operator": "==",
-              "value": "overworld"
-            },
-            {
-              "test": "has_biome_tag",
-              "operator": "==",
-              "value": "overworld_generation"
-            }
-          ]
-        }
-      ]
+      "minecraft:biome_filter": {
+        "all_of": [
+          {
+            "any_of": [
+              {
+                "test": "has_biome_tag",
+                "value": "overworld"
+              },
+              {
+                "test": "has_biome_tag",
+                "value": "overworld_generation"
+              }
+            ]
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "not",
+            "value": "no_andesite"
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "not",
+            "value": "intrusive_deposits"
+          }
+        ]
+      }
     },
     "distribution": {
       "scatter_chance": {

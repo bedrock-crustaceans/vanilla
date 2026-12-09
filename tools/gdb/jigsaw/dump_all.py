@@ -6,12 +6,14 @@ import sys
 import gdb
 
 sys.path.insert(0, os.path.join(os.environ["TOOLS_DIR"], "gdb", "jigsaw"))
-from common import BASE, CLASSES, LAYOUT, MAX_POINTER, MIN_POINTER, NL, PROCESSOR_KINDS, PROCESSORS, hashed_strings, hex_words, install_registry_dump, libcxx_string, pointers_between, read, tree_values, u64
+from common import BASE, CLASSES, LAYOUT, MAX_POINTER, MIN_POINTER, NL, PROCESSOR_KINDS, PROCESSORS, hashed_strings, hex_words, install_registry_dump, libcxx_string, pointers_between, read, string_view, tree_values, u64
 
 ELEMENT_KINDS = {offset: kind for kind, offset in LAYOUT["elements"].items()}
 RULE_LAYOUT = LAYOUT["rules"]
 HASH_OFFSET = LAYOUT["block_states"]["hash_offset"]
 PROCESSORS_OFFSET = LAYOUT["pool_element"]["processors_offset"]
+PROTECTED_TAG = LAYOUT["protected_tag"]
+PROTECTED_TAG_READERS = {"string": libcxx_string, "view": string_view}
 ELEMENT_SIZE = PROCESSORS_OFFSET + 0x18
 BLOCKS = {}
 
@@ -178,7 +180,7 @@ def describe(pointer, depth):
                 names[str(index)] = {"info": info, "deep": deep}
         result["rules_names"] = names
     if vtable == PROCESSORS["protected"]:
-        result["protected"] = libcxx_string(pointer + 0x10)
+        result["protected"] = PROTECTED_TAG_READERS[PROTECTED_TAG["kind"]](pointer + PROTECTED_TAG["offset"])
     if vtable == PROCESSORS["capped"] and depth < 3:
         result["delegate"] = describe(words[1], depth + 1)
     return result

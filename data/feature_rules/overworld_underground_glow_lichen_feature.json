@@ -1,5 +1,5 @@
 {
-  "format_version": "1.16.0",
+  "format_version": "1.26.40",
   "minecraft:feature_rules": {
     "description": {
       "identifier": "minecraft:overworld_underground_glow_lichen_feature",
@@ -12,15 +12,18 @@
           "any_of": [
             {
               "test": "has_biome_tag",
-              "operator": "==",
               "value": "overworld"
             },
             {
               "test": "has_biome_tag",
-              "operator": "==",
               "value": "overworld_generation"
             }
           ]
+        },
+        {
+          "test": "has_biome_tag",
+          "operator": "not",
+          "value": "no_glow_lichen"
         }
       ]
     },

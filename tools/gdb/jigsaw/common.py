@@ -54,6 +54,14 @@ def libcxx_string(address):
         return "?"
 
 
+def string_view(address):
+    try:
+        data, size = struct.unpack("<QQ", read(address, 16))
+        return read(data, min(size, MAX_STRING_READ)).decode("latin1")
+    except Exception:
+        return "?"
+
+
 def tree_values(set_address):
     values = []
     try:
@@ -71,7 +79,7 @@ def tree_values(set_address):
 
 
 def hashed_strings(begin, end):
-    for stride in (40, 32):
+    for stride in (48, 40, 32):
         strings = [libcxx_string(address + 8) for address in range(begin, end, stride)]
         if all(text.startswith("minecraft:") for text in strings):
             return strings
