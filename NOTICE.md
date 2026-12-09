@@ -8,11 +8,11 @@ This repository contains Rust code under the Apache License 2.0 and data derived
 
 ## Content derived from Minecraft: Bedrock Edition
 
-- **Files:** everything under `data/` and `pack/` (`pack/` is the compressed form of `data/`).
-- **Copyright:** Mojang Studios / Microsoft Corporation, in whatever of it remains in these files.
-- **Origin:** Bedrock Dedicated Server, version in `BDS_VERSION`. Behavior packs and structure templates it ships (`data/biomes`, `data/worldgen`, `data/features`, `data/feature_rules`, `data/structures`), and parameters, weights, identifiers and hashes read from a running server (`data/climate`, `data/jigsaw`, `data/jigsaw/trial_chambers_structure.json`, `data/blocks/flags.json`).
-- **`data/blocks/block_hashes.json`:** block permutation hashes, names and states for that version, read from a running server. Only the tools use it.
-- **Terms:** kept so that servers such as Chorus stay compatible with vanilla Bedrock worlds and clients, since a world made in vanilla has to keep generating the same way next to its explored chunks. Use is subject to the Minecraft End User License Agreement and usage guidelines. This repository grants no license or other rights in this content, and the Apache-2.0 license does not cover it. Anyone who uses it is responsible for having the rights to do so.
+- Files: everything under `data/` and `pack/` (`pack/` is the compressed form of `data/`).
+- Copyright: Mojang Studios / Microsoft Corporation, in whatever of it remains in these files.
+- Origin: Bedrock Dedicated Server, version in `BDS_VERSION`. Behavior packs and structure templates that it ships (`data/biomes`, `data/worldgen`, `data/features`, `data/feature_rules`, `data/structures`), and parameters, weights, identifiers and hashes read from a running server (`data/climate`, `data/jigsaw`, `data/jigsaw/trial_chambers_structure.json`, `data/blocks/flags.json`).
+- `data/blocks/block_hashes.json`: block permutation hashes, names and states for that version, read from a running server. Only the tools use it.
+- Terms: kept so that servers such as Chorus stay compatible with vanilla Bedrock worlds and clients, since a world made in vanilla has to keep generating the same way next to its explored chunks. Use is subject to the Minecraft End User License Agreement and usage guidelines. This repository grants no license or other rights in this content, and the Apache-2.0 license does not cover it. Anyone who uses it is responsible for having the rights to do so.
 
 ## Crates
 

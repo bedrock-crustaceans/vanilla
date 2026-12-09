@@ -2,7 +2,7 @@ import json
 import os
 import sys
 
-from rtti import Elf, WORD, containing_vtable, descendants, primary_vtable, primary_vtables, typeinfos
+from rtti import Elf, WORD, descendants, primary_vtable, primary_vtables, typeinfos
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ADDRESS_SECTIONS = ("processors", "aliases", "elements")

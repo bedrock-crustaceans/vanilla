@@ -1,6 +1,6 @@
 # xtask
 
-Regenerates and packs the data, run as `cargo xtask <command>` (an alias for `cargo run --release --package xtask --`).
+Run as `cargo xtask <command>` (an alias for `cargo run --release --package xtask --`). `[data dir]` is the repository root; it defaults to `BEDROCK_DATA_DIR`, then to this repository.
 
 ```
 cargo xtask pack [data dir]
@@ -10,16 +10,8 @@ cargo xtask features <bds dir> [data dir]
 cargo xtask jigsaw <dump dir> [data dir]
 ```
 
-`[data dir]` is the repository root (the folder that holds `data/`). When omitted, `BEDROCK_DATA_DIR` is used, then the repository this crate is in.
-
-| Command | What it does |
-|---|---|
-| `pack` | Packs `data/` into `pack/tables.br` and `pack/templates.br`. Refuses to write unless every file decodes back to its exact original bytes. |
-| `extract` | Writes `data/biomes/*.biome.json` and `data/worldgen/{template_pools,structures,structure_sets,processors}`, a later pack replacing an earlier one, with comments and trailing commas removed and pretty printed. Deletes the old `biomes` and `worldgen` folders first and never touches `data/structures`. |
-| `features` | Writes one file per document into `data/features` and `data/feature_rules`, with comments and trailing commas removed, pretty printed, named after the last part of the identifier. |
-| `bds` | Runs `extract` and `features`. |
-| `jigsaw` | Converts the dumps of a running BDS (`pools_raw.json`, `rules_raw.json`, `procs_raw.json`, `aliases_raw.json`) into `data/jigsaw/<family>.json`, and patches the pool aliases into `data/jigsaw/trial_chambers_structure.json`, which must exist. |
-
-`jigsaw` resolves rule result blocks through `data/blocks/block_hashes.json`, a table from block permutation hash to identifier and states. Capture it from a running server with `capture/block_states.py` when the BDS version changes.
-
-`data/climate/biome_climate.json` is a memory capture and is not produced here. See [../README.md](../README.md) for how the capture scripts work.
+- `pack`: writes `pack/tables.br` and `pack/templates.br` from `data/`.
+- `extract`: rewrites `data/biomes` and `data/worldgen` from the behavior packs, a later pack replacing an earlier one. Comments, trailing commas and byte order marks are removed and the JSON is pretty printed with the key order of the source. Whole numbers are written without a decimal point (`0.0` becomes `0`). `data/structures` is never touched.
+- `features`: rewrites `data/features` and `data/feature_rules`, one file per document, named after the last part of the identifier. Files in `definitions/` come first, then the packs oldest to newest, and the last document of an identifier wins. Three feature rules have Mojang's doubled namespace (`minecraft:minecraft:overworld_surface_sand_feature` and two more), which is kept.
+- `bds`: `extract` then `features`.
+- `jigsaw`: converts `pools_raw.json`, `rules_raw.json`, `procs_raw.json` and `aliases_raw.json` into `data/jigsaw/<family>.json` and patches the aliases into `data/jigsaw/trial_chambers_structure.json`, which must exist. Rule result blocks are resolved through `data/blocks/block_hashes.json`.

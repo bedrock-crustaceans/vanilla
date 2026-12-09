@@ -168,13 +168,3 @@ def descendants(elf, mangled_name):
             seen.add(typeinfo)
             pending.append(typeinfo)
     return seen
-
-
-def containing_vtable(elf, slot, limit=4096):
-    address = slot
-    for _ in range(limit):
-        address -= WORD
-        typeinfo = elf.pointer(address)
-        if typeinfo is not None and elf.is_plain_zero(address - WORD) and elf.pointer(typeinfo + WORD) is not None and elf.pointer(address + WORD) is not None:
-            return address + WORD, (slot - address - WORD) // WORD
-    return None
