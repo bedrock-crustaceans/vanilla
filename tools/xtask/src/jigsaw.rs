@@ -116,11 +116,12 @@ fn vector_parts(blocks: &Blocks, processors: &Value) -> (Vec<Rule>, Option<Strin
                 let raw = processor["rules_raw"].as_array().expect("rule words");
                 let names = &processor["rules_names"];
                 let random_block_match_input = number(&processor["random_block_match_input"]);
+                let (input_word, block_word) = (number(&processor["rule_input_word"]) as usize, number(&processor["rule_block_word"]) as usize);
                 for start in (0..raw.len()).step_by(number(&processor["rule_words"]) as usize) {
-                    assert_eq!(hex(&raw[start + 7]), random_block_match_input);
+                    assert_eq!(hex(&raw[start + input_word]), random_block_match_input);
                     let input = &names[(start + 2).to_string()];
                     let name = input["deep"].as_str().map_or_else(|| text(&input["info"]["type_name"]), |deep| deep);
-                    let (to, to_states) = blocks.result(&names[(start + 22).to_string()]["info"]["block"]);
+                    let (to, to_states) = blocks.result(&names[(start + block_word).to_string()]["info"]["block"]);
                     rules.push(Rule {
                         from: Input::Chance {
                             block: bare(name).to_owned(),

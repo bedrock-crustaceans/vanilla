@@ -6,10 +6,10 @@ import gdb
 
 TOOLS_DIR = os.environ["TOOLS_DIR"]
 
-with open(os.path.join(os.path.dirname(TOOLS_DIR), "BDS_VERSION"), encoding="utf-8") as handle:
-    BDS_VERSION = handle.read().strip()
+with open(os.path.join(os.path.dirname(TOOLS_DIR), "LAYOUT"), encoding="utf-8") as handle:
+    LAYOUT_NAME = handle.read().strip()
 
-LAYOUT_PATH = os.environ.get("BDS_LAYOUT") or os.path.join(TOOLS_DIR, "layouts", BDS_VERSION, "layout.json")
+LAYOUT_PATH = os.environ.get("BDS_LAYOUT") or os.path.join(TOOLS_DIR, "layouts", LAYOUT_NAME, "layout.json")
 
 with open(LAYOUT_PATH, encoding="utf-8") as handle:
     LAYOUT = json.load(handle)

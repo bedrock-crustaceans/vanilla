@@ -11,13 +11,13 @@ MAX_POINTER = 0x7FFFFFFFFFFF
 MAX_STRING_LENGTH = 128
 
 
-def bds_version():
-    with open(os.path.join(os.path.dirname(TOOLS_DIR), "BDS_VERSION"), encoding="utf-8") as handle:
+def layout_name():
+    with open(os.path.join(os.path.dirname(TOOLS_DIR), "LAYOUT"), encoding="utf-8") as handle:
         return handle.read().strip()
 
 
 def layout_file(variable, name):
-    return os.environ.get(variable) or os.path.join(TOOLS_DIR, "layouts", bds_version(), name)
+    return os.environ.get(variable) or os.path.join(TOOLS_DIR, "layouts", layout_name(), name)
 
 
 def load_layout(section):

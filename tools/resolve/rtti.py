@@ -54,6 +54,17 @@ class Elf:
         table = self.data[start : start + tags[DT_RELASZ]]
         return {slot: addend for slot, info, addend in struct.iter_unpack("<QQq", table) if info & 0xFFFFFFFF == R_X86_64_RELATIVE}
 
+    def section(self, name):
+        header_offset, = struct.unpack_from("<Q", self.data, 0x28)
+        entry_size, count, names_index = struct.unpack_from("<HHH", self.data, 0x3A)
+        headers = [struct.unpack_from("<IIQQQQ", self.data, header_offset + index * entry_size) for index in range(count)]
+        names_offset = headers[names_index][4]
+        for name_offset, _, _, address, _, size in headers:
+            start = names_offset + name_offset
+            if bytes(self.data[start : self.data.find(b"\0", start)]) == name.encode():
+                return address, size
+        raise LookupError(f"no section {name}")
+
     def pointer(self, address):
         return self.relative.get(address)
 

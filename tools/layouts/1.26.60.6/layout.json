@@ -43,7 +43,9 @@
   },
   "rules": {
     "words": 29,
-    "random_block_match_input": 2
+    "random_block_match_input": 2,
+    "input_word": 7,
+    "block_word": 22
   },
   "biomes": {
     "vtable": 263978088,
@@ -60,5 +62,8 @@
       "string": 264658960,
       "compound": 264657608
     }
+  },
+  "pool_element": {
+    "processors_offset": 240
   }
 }

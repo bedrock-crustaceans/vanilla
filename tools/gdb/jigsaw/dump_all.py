@@ -10,6 +10,9 @@ from common import BASE, CLASSES, LAYOUT, MAX_POINTER, MIN_POINTER, NL, PROCESSO
 
 ELEMENT_KINDS = {offset: kind for kind, offset in LAYOUT["elements"].items()}
 RULE_LAYOUT = LAYOUT["rules"]
+HASH_OFFSET = LAYOUT["block_states"]["hash_offset"]
+PROCESSORS_OFFSET = LAYOUT["pool_element"]["processors_offset"]
+ELEMENT_SIZE = PROCESSORS_OFFSET + 0x18
 BLOCKS = {}
 
 
@@ -19,7 +22,7 @@ def block_name(pointer):
     result = {"ptr": hex(pointer)}
     try:
         raw = read(pointer, 0x200)
-        result["hash"] = struct.unpack("<I", raw[280:284])[0]
+        result["hash"] = struct.unpack("<I", raw[HASH_OFFSET : HASH_OFFSET + 4])[0]
         legacy = struct.unpack("<Q", raw[0x68:0x70])[0]
         blob = read(legacy, 0x400)
         index = blob.find(b"minecraft:")
@@ -163,6 +166,8 @@ def describe(pointer, depth):
         begin, end = words[1], words[2]
         result["rules_bytes"] = end - begin
         result["rule_words"] = RULE_LAYOUT["words"]
+        result["rule_input_word"] = RULE_LAYOUT["input_word"]
+        result["rule_block_word"] = RULE_LAYOUT["block_word"]
         result["random_block_match_input"] = RULE_LAYOUT["random_block_match_input"]
         result["rules_raw"] = [hex(w) for w in pointers_between(begin, end)]
         names = {}
@@ -194,7 +199,7 @@ def dump(registry):
         for pointer in set(pointers):
             if pointer in elements:
                 continue
-            raw = read(pointer, 0x108)
+            raw = read(pointer, ELEMENT_SIZE)
             vtable = struct.unpack("<Q", raw[:8])[0]
             elements[pointer] = {
                 "vtable": vtable - BASE,
@@ -202,7 +207,7 @@ def dump(registry):
                 "location": libcxx_string(pointer + 0x88),
                 "id": libcxx_string(pointer + 0xA0),
                 "settings": list(raw[0xE8:0xEB]),
-                "processors": hex(struct.unpack("<Q", raw[0xF0:0xF8])[0]),
+                "processors": hex(struct.unpack("<Q", raw[PROCESSORS_OFFSET : PROCESSORS_OFFSET + 8])[0]),
                 "block_rules": hex(struct.unpack("<Q", raw[0xD0:0xD8])[0]),
                 "tag_rules": hex(struct.unpack("<Q", raw[0xD8:0xE0])[0]),
                 "actor_rules": hex(struct.unpack("<Q", raw[0xE0:0xE8])[0]),
