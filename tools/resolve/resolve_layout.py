@@ -8,8 +8,6 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ADDRESS_SECTIONS = ("processors", "aliases", "elements")
 LAYOUT_FILE = "layout.json"
 BLOCK_VTABLES_FILE = "blocktype_vtables.json"
-OBSOLETE_BLOCK_KEYS = ("vtable_range",)
-
 
 def load(path):
     with open(path, encoding="utf-8") as handle:
@@ -38,8 +36,7 @@ def resolve(elf, classes, previous):
     layout["biomes"]["vtable"] = primary_vtable(elf, classes["biome"])
     layout["block_states"]["vtable"] = primary_vtable(elf, classes["block_states"]["block"])
     layout["block_states"]["tags"] = {role: primary_vtable(elf, name) for role, name in classes["block_states"]["tags"].items()}
-    for key in OBSOLETE_BLOCK_KEYS:
-        layout["blocks"].pop(key, None)
+    layout.pop("blocks", None)
     return layout, block_vtables(elf, classes)
 
 

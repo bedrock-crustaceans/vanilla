@@ -27,7 +27,7 @@ The crate embeds the brotli packs in `pack/`, not the loose files, and decodes t
 | `data/jigsaw` | Pools and rule sets that BDS builds in C++ at startup, dumped from a running server (`tools/gdb/jigsaw`) and converted by `cargo xtask jigsaw`. `trial_chambers_structure.json` is a `minecraft:jigsaw` document with the pool aliases patched in. |
 | `data/ids/biomes.json` | Read from server memory by `tools/capture/biomes.py`. Pack biome name to the numeric biome id the server stores in chunks. |
 | `data/climate/biome_climate.json` | Read from server memory by `tools/capture`. Biome name to a list of points, each six `[min, max]` ranges: temperature, humidity, continentalness, erosion, depth, weirdness. |
-| `data/blocks` | `flags.json` and `block_hashes.json`, captured from server memory. Used by the tools only, not embedded. |
+| `data/blocks` | `block_hashes.json`, captured from server memory. Used by the tools only, not embedded. |
 | `data/structures` | Structure templates, see below. |
 | `pack/` | Compressed form of `data/`, written by `cargo xtask pack`. |
 | `codec/` | The pack formats (`bedrock_vanilla_codec`). |
