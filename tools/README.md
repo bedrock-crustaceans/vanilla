@@ -26,11 +26,11 @@ Run the Python and shell commands from `tools/`. Download the Windows and Linux 
    cargo xtask jigsaw <dump dir>
    ```
    `run_trace.sh` starts the server under gdb, the script dumps the registry at the first call of a registry getter, and the server is killed. The dumps print `DUMP`, `RULES`, `PROCS` and `ALIAS` lines, which `split_dump.py` writes to `pools_raw.json`, `rules_raw.json`, `procs_raw.json` and `aliases_raw.json`. Diff `data/jigsaw` against the old version.
-6. Biome climate. `biomes.py` fails if the `biomes` offsets of the layout no longer hold:
+6. Biome ids and climate. `biomes.py` fails if the `biomes` offsets of the layout no longer hold:
    ```
-   python capture/biomes.py <bds dir> <ids file>
+   python capture/biomes.py <bds dir> ../data/ids/biomes.json
    python capture/biome_climate.py <bds dir> <capture.json> [seed]
-   python capture/convert_climate.py <capture.json> <ids file> ../data/climate/biome_climate.json
+   python capture/convert_climate.py <capture.json> ../data/ids/biomes.json ../data/climate/biome_climate.json
    ```
 7. `data/structures` has no converter. Compare the structure files of the new version with the old ones and convert what changed by hand.
 8. `cargo xtask pack`, `cargo test --workspace`, commit `data/` and `pack/`.

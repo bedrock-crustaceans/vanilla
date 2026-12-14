@@ -1,3 +1,4 @@
+import json
 import struct
 import sys
 import time
@@ -42,7 +43,7 @@ def check(biomes):
 
 def main():
     if len(sys.argv) != 3:
-        sys.exit("usage: biomes.py <bds dir> <out ids file>")
+        sys.exit("usage: biomes.py <bds dir> <out ids.json>")
     bds_dir, out_path = sys.argv[1:]
     server = Server(bds_dir, "capture_biomes", "1", 19394)
     server.start(240)
@@ -50,8 +51,9 @@ def main():
         time.sleep(5)
         biomes = find_biomes(Memory(server.pid), load_layout("biomes"))
         ids = sorted(set(biomes.values()))
+        rows = ",\n".join(f"  {json.dumps(name)}: {biome_id}" for biome_id, name in ids)
         with open(out_path, "w", encoding="utf-8", newline="\n") as handle:
-            handle.write("".join(f"{biome_id} {name}\n" for biome_id, name in ids))
+            handle.write("{\n" + rows + "\n}\n")
         print("written", out_path, len(ids), flush=True)
     finally:
         server.stop()

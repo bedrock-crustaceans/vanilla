@@ -6,7 +6,7 @@ FIXED_POINT_SCALE = 10000
 
 def read_ids(path):
     with open(path, encoding="utf-8") as handle:
-        return {int(number): name for number, name in (line.split() for line in handle)}
+        return {biome_id: name for name, biome_id in json.load(handle).items()}
 
 
 def to_ranges(values):
@@ -32,7 +32,7 @@ def render(grouped):
 
 def main():
     if len(sys.argv) != 4:
-        sys.exit("usage: convert_climate.py <capture.json> <biome ids file> <out.json>")
+        sys.exit("usage: convert_climate.py <capture.json> <biome ids.json> <out.json>")
     capture_path, ids_path, out_path = sys.argv[1:]
     grouped = group_by_biome(capture_path, read_ids(ids_path))
     with open(out_path, "w", encoding="utf-8", newline="\n") as handle:

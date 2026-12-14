@@ -56,6 +56,10 @@ pub fn feature_rules() -> Table {
     table("feature_rules")
 }
 
+pub fn ids() -> Table {
+    table("ids")
+}
+
 pub fn jigsaw() -> Table {
     table("jigsaw")
 }
@@ -84,7 +88,7 @@ mod tests {
     use std::fs;
     use std::path::{Path, PathBuf};
 
-    const FOLDERS: [&str; 6] = ["biomes", "climate", "feature_rules", "features", "jigsaw", "worldgen"];
+    const FOLDERS: [&str; 7] = ["biomes", "climate", "feature_rules", "features", "ids", "jigsaw", "worldgen"];
 
     fn loose(folder: &Path, prefix: &str, files: &mut Vec<(String, PathBuf)>) {
         let mut children: Vec<PathBuf> = fs::read_dir(folder).expect("a readable folder").map(|child| child.expect("an entry").path()).collect();
